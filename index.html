@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Grand Haven | Boutique Hotel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo">THE GRAND <span>HAVEN.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#booking" class="header-btn">Book Your Stay</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">A PLACE TO UNWIND</p>
+        <h1>Experience Luxury.<br>Feel at Home.</h1>
+        <p>Discover a beautiful escape where comfort meets elegance.</p>
+        <a href="#amenities" class="primary-btn">Explore Amenities →</a>
+    </div>
+    <div class="hero-note">YOUR PRIVATE ESCAPE · EST. 2020</div>
+</section>
+
+<section class="about section" id="about">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900" alt="Boutique hotel exterior">
+    </div>
+    <div class="about-content">
+        <p class="eyebrow">WELCOME TO OUR HOTEL</p>
+        <h2>Where Every Stay<br>Becomes a Memory</h2>
+        <p>
+            The Grand Haven is a boutique hotel designed for travelers
+            who appreciate beautiful spaces, thoughtful hospitality
+            and unforgettable experiences.
+        </p>
+        <a href="#rooms" class="text-link">Discover Our Hotel →</a>
+    </div>
+</section>
+
+<section class="amenities section" id="amenities">
+    <div class="section-heading">
+        <p class="eyebrow">COMFORT & EXPERIENCES</p>
+        <h2>Our Premium Amenities</h2>
+        <p>Everything you need for a relaxing and memorable stay.</p>
+    </div>
+
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="wellness">Wellness</button>
+        <button class="filter-btn" data-filter="dining">Dining</button>
+        <button class="filter-btn" data-filter="comfort">Comfort</button>
+    </div>
+
+    <div class="amenities-grid">
+        <article class="amenity-card" data-category="wellness">
+            <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=700" alt="Swimming pool">
+            <div class="card-content">
+                <span>WELLNESS</span>
+                <h3>Infinity Swimming Pool</h3>
+                <p>Relax and refresh in our beautiful outdoor pool.</p>
+                <small>Open: 7 AM – 8 PM</small>
+            </div>
+        </article>
+
+        <article class="amenity-card" data-category="wellness">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700" alt="Spa">
+            <div class="card-content">
+                <span>WELLNESS</span>
+                <h3>Luxury Spa</h3>
+                <p>Enjoy relaxing therapies and wellness treatments.</p>
+                <small>Open: 9 AM – 9 PM</small>
+            </div>
+        </article>
+
+        <article class="amenity-card" data-category="wellness">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700" alt="Gym">
+            <div class="card-content">
+                <span>FITNESS</span>
+                <h3>Fitness Center</h3>
+                <p>Stay active with our modern fitness equipment.</p>
+                <small>Open: 6 AM – 10 PM</small>
+            </div>
+        </article>
+
+        <article class="amenity-card" data-category="dining">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700" alt="Restaurant">
+            <div class="card-content">
+                <span>DINING</span>
+                <h3>Fine Dining</h3>
+                <p>Discover delicious dishes prepared by expert chefs.</p>
+                <small>Open: 8 AM – 11 PM</small>
+            </div>
+        </article>
+
+        <article class="amenity-card" data-category="comfort">
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=700" alt="Hotel lounge">
+            <div class="card-content">
+                <span>COMFORT</span>
+                <h3>Free High-Speed Wi-Fi</h3>
+                <p>Stay connected throughout your hotel experience.</p>
+                <small>Available 24/7</small>
+            </div>
+        </article>
+
+        <article class="amenity-card" data-category="comfort">
+            <img src="https://images.unsplash.com/photo-1601918774946-25832a4be0d6?w=700" alt="Hotel concierge">
+            <div class="card-content">
+                <span>COMFORT</span>
+                <h3>24/7 Concierge</h3>
+                <p>Our team is always ready to assist you.</p>
+                <small>Available 24/7</small>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="rooms section" id="rooms">
+    <div class="section-heading">
+        <p class="eyebrow">STAY IN STYLE</p>
+        <h2>Rooms & Suites</h2>
+        <p>Beautifully designed spaces made for your comfort.</p>
+    </div>
+
+    <div class="room-grid">
+        <article class="room-card">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800" alt="Deluxe room">
+            <div>
+                <h3>Deluxe Room</h3>
+                <p>Elegant interiors and a comfortable king-size bed.</p>
+                <strong>₹4,999 <small>/ night</small></strong>
+            </div>
+        </article>
+
+        <article class="room-card">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800" alt="Premium suite">
+            <div>
+                <h3>Premium Suite</h3>
+                <p>Extra space and a luxurious private living area.</p>
+                <strong>₹7,999 <small>/ night</small></strong>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="experience">
+    <div>
+        <p class="eyebrow">MAKE EVERY MOMENT SPECIAL</p>
+        <h2>More Than Just a Stay</h2>
+        <p>Relax, explore and create unforgettable memories with us.</p>
+        <a href="#booking" class="primary-btn">Plan Your Stay →</a>
+    </div>
+</section>
+
+<section class="gallery section" id="gallery">
+    <div class="section-heading">
+        <p class="eyebrow">A GLIMPSE OF PARADISE</p>
+        <h2>Hotel Gallery</h2>
+    </div>
+
+    <div class="gallery-grid">
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700" alt="Hotel pool">
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=700" alt="Hotel villa">
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=700" alt="Luxury room">
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=700" alt="Hotel resort">
+    </div>
+</section>
+
+<section class="booking section" id="booking">
+    <div class="section-heading">
+        <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+        <h2>Book Your Stay</h2>
+        <p>Send us your stay details and our team will contact you.</p>
+    </div>
+
+    <form id="bookingForm" class="booking-form">
+        <div class="form-group">
+            <label for="guestName">Full Name</label>
+            <input type="text" id="guestName" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="guestEmail">Email Address</label>
+            <input type="email" id="guestEmail" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="checkIn">Check-in</label>
+            <input type="date" id="checkIn" required>
+        </div>
+
+        <div class="form-group">
+            <label for="checkOut">Check-out</label>
+            <input type="date" id="checkOut" required>
+        </div>
+
+        <div class="form-group">
+            <label for="guests">Guests</label>
+            <select id="guests">
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="roomType">Room Type</label>
+            <select id="roomType">
+                <option>Deluxe Room</option>
+                <option>Premium Suite</option>
+            </select>
+        </div>
+
+        <button type="submit" class="primary-btn form-submit">Send Booking Enquiry</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+    </form>
+</section>
+
+<section class="contact section" id="contact">
+    <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+    <h2>Let's Connect</h2>
+    <p>Email: hello@thegrandhaven.com</p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Address: Hapur, Uttar Pradesh, India</p>
+</section>
+</main>
+
+<footer>
+    <a href="#" class="logo">THE GRAND <span>HAVEN.</span></a>
+    <p>© 2026 The Grand Haven. All Rights Reserved.</p>
+    <a href="#home">Back to top ↑</a>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="closeLightbox" aria-label="Close image">×</button>
+    <img id="lightboxImage" src="" alt="Gallery preview">
+</div>
+
+<button id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
